@@ -1,0 +1,13 @@
+.env*
+!.env.example
+.DS_Store
+node_modules/
+dist/
+data/
+uploads/
+*.log
+*.pem
+*.key
+*.zip
+*.webm
+*.mp4

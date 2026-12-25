@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>山野编辑部 · Open Editorial Studio</title>
+    <link rel="stylesheet" href="web/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <button class="brand" data-go="home">
+          <svg viewBox="0 0 44 44" width="40" fill="currentColor">
+            <rect width="44" height="44" rx="12" />
+            <path
+              fill="#fff6dd"
+              d="M6 29V15l15 7v14zm32 0V15l-15 7v14zM10 14l7-8 5 7 4-5 8 6-12 6z"
+            /></svg
+          >山野编辑部
+        </button>
+        <nav></nav>
+        <button id="mode" data-act="settings">● 本地模式</button>
+      </div>
+    </header>
+    <main></main>
+    <dialog></dialog>
+    <output role="status"></output>
+    <script src="web/vendor/jszip.min.js"></script>
+    <script src="web/art.js"></script>
+    <script src="web/editorial.js"></script>
+    <script src="web/app.js"></script>
+  </body>
+</html>
